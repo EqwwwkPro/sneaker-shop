@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Кроссовки — KROSS LAB</title>
+  <meta name="description" content="Описание, фото, размеры и цена кроссовок в интернет-магазине KROSS LAB. Доставка по Казахстану и примерка при получении.">
+  <meta name="keywords" content="кроссовки, размеры кроссовок, купить кроссовки, KROSS LAB">
+  <meta name="author" content="KROSS LAB">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- шапка -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Главное меню">
+      <div class="container">
+        <a class="logo" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#catalog">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#features">Доставка</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакты</a></li>
+          </ul>
+          <a class="cart-link" href="cart.html">
+            Корзина
+            <span class="cart-link__counter d-none" id="cartCounter">0</span>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <nav aria-label="Навигационная цепочка">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item"><a href="index.html#catalog" id="crumbCategory">Каталог</a></li>
+        <li class="breadcrumb-item active" aria-current="page" id="crumbName">Товар</li>
+      </ol>
+    </nav>
+
+    <!-- товар -->
+    <section class="row g-4 g-lg-5" id="productSection">
+      <!-- галерея -->
+      <div class="col-12 col-lg-7">
+        <div class="gallery">
+          <div class="gallery__main">
+            <img src="images/products/sneaker-01.jpg" alt="" id="galleryImage" width="900" height="900">
+            <button type="button" class="gallery__arrow gallery__arrow--prev" id="galleryPrev" aria-label="Предыдущее фото">‹</button>
+            <button type="button" class="gallery__arrow gallery__arrow--next" id="galleryNext" aria-label="Следующее фото">›</button>
+          </div>
+          <div class="gallery__thumbs" id="galleryThumbs"></div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="product-info">
+          <span class="product-info__category" id="productCategory"></span>
+          <h1 class="product-info__title" id="productName">Кроссовки</h1>
+          <div class="d-flex gap-3 align-items-center flex-wrap">
+            <span class="rating"><span class="rating__star" aria-hidden="true">★★★★★</span> <span id="productRating"></span></span>
+            <span class="text-secondary">Цвет: <span id="productColor"></span></span>
+          </div>
+
+          <p class="product-info__price">
+            <span id="productPrice"></span>
+            <span class="price-old" id="productOldPrice"></span>
+          </p>
+
+          <p id="productDescription"></p>
+
+          <fieldset class="mt-4">
+            <legend class="product-info__label fs-6">Размер (EU)</legend>
+            <div class="sizes" id="sizeList"></div>
+            <p class="size-error" id="sizeError" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="buy-row">
+            <div class="qty" role="group" aria-label="Количество">
+              <button type="button" id="qtyMinus" aria-label="Уменьшить количество">−</button>
+              <span class="qty__value" id="qtyValue">1</span>
+              <button type="button" id="qtyPlus" aria-label="Увеличить количество">+</button>
+            </div>
+            <button type="button" class="btn-kross" id="addToCartBtn">Добавить в корзину</button>
+          </div>
+
+          <div class="accordion product-accordion" id="productAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#accFeatures" aria-expanded="true" aria-controls="accFeatures">Характеристики</button>
+              </h2>
+              <div id="accFeatures" class="accordion-collapse collapse show" data-bs-parent="#productAccordion">
+                <div class="accordion-body">
+                  <ul class="mb-0" id="productFeatures"></ul>
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accSize" aria-expanded="false" aria-controls="accSize">Как выбрать размер</button>
+              </h2>
+              <div id="accSize" class="accordion-collapse collapse" data-bs-parent="#productAccordion">
+                <div class="accordion-body">
+                  Встаньте на лист бумаги, отметьте пятку и самый длинный палец и измерьте расстояние.
+                  Длина стопы 25 см соответствует размеру 40, 26 см — 41, 27 см — 42–43.
+                  Если сомневаетесь — берите на полразмера больше: при получении можно примерить.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#accDelivery" aria-expanded="false" aria-controls="accDelivery">Доставка и обмен</button>
+              </h2>
+              <div id="accDelivery" class="accordion-collapse collapse" data-bs-parent="#productAccordion">
+                <div class="accordion-body">
+                  Курьером по Алматы и Астане — 1–2 дня, по Казахстану — 3–5 дней.
+                  Бесплатно при заказе от 50 000 ₸. Обмен и возврат в течение 30 дней.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="empty-state d-none" id="notFound">
+      <div class="empty-state__emoji" aria-hidden="true">🤷</div>
+      <h2 class="h3">Такой модели нет</h2>
+      <p class="text-secondary">Возможно, ссылка устарела. Загляните в каталог — там много интересного.</p>
+      <a href="index.html#catalog" class="btn-kross">В каталог</a>
+    </section>
+
+    <!-- похожие модели -->
+    <section class="section pb-0" aria-labelledby="relatedTitle">
+      <div class="related__head">
+        <h2 class="section-title mb-0" id="relatedTitle">Похожие модели</h2>
+        <div class="related__arrows">
+          <button type="button" id="relatedPrev" aria-label="Прокрутить назад">←</button>
+          <button type="button" id="relatedNext" aria-label="Прокрутить вперёд">→</button>
+        </div>
+      </div>
+      <div class="related__track" id="relatedTrack"></div>
+    </section>
+  </main>
+
+  <!-- подвал -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <a class="logo mb-3" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
+          <p>Учебный проект интернет-магазина кроссовок по дисциплине «Web-дизайн».</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h3 class="site-footer__title">Каталог</h3>
+          <ul>
+            <li><a href="index.html#catalog">Все модели</a></li>
+            <li><a href="index.html?category=running#catalog">Бег</a></li>
+            <li><a href="index.html?category=basketball#catalog">Баскетбол</a></li>
+            <li><a href="index.html?category=skate#catalog">Скейт</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h3 class="site-footer__title">Покупателям</h3>
+          <ul>
+            <li><a href="cart.html">Корзина</a></li>
+            <li><a href="index.html#features">Доставка и оплата</a></li>
+            <li><a href="index.html#features">Обмен и возврат</a></li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-3">
+          <h3 class="site-footer__title">Контакты</h3>
+          <address class="mb-0">
+            г. Алматы, пр. Абая, 10<br>
+            <a href="tel:+77001234567">+7 700 123-45-67</a><br>
+            <a href="mailto:hello@krosslab.kz">hello@krosslab.kz</a>
+          </address>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        © <span id="currentYear">2026</span> KROSS LAB. Фото: Unsplash.
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="cartToast" class="toast toast-kross" role="status" aria-live="polite" aria-atomic="true">
+      <div class="toast-body d-flex justify-content-between align-items-center gap-3">
+        <span id="toastText">Товар добавлен в корзину</span>
+        <a href="cart.html" class="btn-kross btn-kross--accent py-1 px-3">В корзину</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>
