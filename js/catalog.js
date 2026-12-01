@@ -89,9 +89,8 @@ function renderCatalog() {
   if (list.length === 0) {
     grid.innerHTML =
       '<div class="col-12"><div class="empty-state">' +
-        '<div class="empty-state__emoji" aria-hidden="true">🔍</div>' +
         "<h3>Ничего не нашлось</h3>" +
-        '<p class="text-secondary">Попробуйте другое название или категорию</p>' +
+        '<p class="text-secondary">Проверьте название или выберите другую категорию.</p>' +
       "</div></div>";
     countText.textContent = "";
     return;

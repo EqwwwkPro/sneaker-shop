@@ -33,7 +33,7 @@ function renderCart() {
       '<img class="cart-item__image" src="' + product.image + '" alt="Кроссовки ' + product.name + '" width="110" height="110">' +
       "<div>" +
         '<h3 class="cart-item__title"><a href="product.html?id=' + product.id + '">' + product.name + "</a></h3>" +
-        '<p class="cart-item__meta">Размер ' + item.size + " · " + product.color + " · " + formatPrice(product.price) + " / пара</p>" +
+        '<p class="cart-item__meta">Размер ' + item.size + ", " + product.color.toLowerCase() + ". " + formatPrice(product.price) + " за пару</p>" +
         '<div class="qty qty--small">' +
           '<button type="button" data-action="minus" data-index="' + index + '" aria-label="Уменьшить количество">−</button>' +
           '<span class="qty__value">' + item.qty + "</span>" +
@@ -113,11 +113,11 @@ function renderDeliveryDate() {
   let text;
   if (deliveryType === "pickup") {
     date.setDate(date.getDate() + 1);
-    text = "Заберите заказ начиная с ";
+    text = "Забрать заказ можно: ";
   } else {
     const days = (city === "Алматы" || city === "Астана") ? 2 : 5;
     date.setDate(date.getDate() + days);
-    text = "Ориентировочная дата доставки: ";
+    text = "Примерная дата доставки: ";
   }
 
   const formatted = date.toLocaleDateString("ru-RU", {
@@ -126,7 +126,7 @@ function renderDeliveryDate() {
     month: "long"
   });
 
-  document.getElementById("deliveryDate").textContent = "📅 " + text + formatted;
+  document.getElementById("deliveryDate").textContent = text + formatted;
   return formatted;
 }
 
@@ -261,12 +261,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (code === PROMO_CODE) {
       promoApplied = true;
-      message.textContent = "Промокод применён: −10%";
-      message.style.color = "#d7ff3a";
+      message.textContent = "Промокод применён, скидка 10%";
+      message.style.color = "#03814a";
     } else {
       promoApplied = false;
       message.textContent = "Такого промокода нет";
-      message.style.color = "#ff8a75";
+      message.style.color = "#e30000";
     }
     renderSummary();
   });
@@ -328,9 +328,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
     document.getElementById("orderNumber").textContent = orderNumber;
     document.getElementById("orderText").textContent =
-      formData.get("name").trim() + ", спасибо! Сумма заказа — " + formatPrice(totals.total) +
-      ". " + (totals.deliveryType === "pickup" ? "Забрать можно с " : "Курьер привезёт заказ ") + deliveryDate +
-      ". Подтверждение отправим на " + formData.get("email").trim() + ".";
+      formData.get("name").trim() + ", спасибо за заказ. Сумма: " + formatPrice(totals.total) +
+      ". " + (totals.deliveryType === "pickup" ? "Забрать заказ можно: " : "Дата доставки: ") + deliveryDate +
+      ". Подтверждение придёт на " + formData.get("email").trim() + ".";
 
     const modal = new bootstrap.Modal(document.getElementById("orderModal"));
     modal.show();

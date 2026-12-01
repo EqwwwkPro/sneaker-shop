@@ -108,11 +108,11 @@ function initSubscribeForm() {
       message.className = "subscribe__message is-error";
       input.classList.add("is-invalid");
     } else if (!emailPattern.test(email)) {
-      message.textContent = "Похоже, в адресе ошибка";
+      message.textContent = "Проверьте адрес, например you@mail.kz";
       message.className = "subscribe__message is-error";
       input.classList.add("is-invalid");
     } else {
-      message.textContent = "Готово! Скидка 10% уже летит на " + email;
+      message.textContent = "Вы подписаны. Промокод придёт на " + email;
       message.className = "subscribe__message is-success";
       input.classList.remove("is-invalid");
       form.reset();

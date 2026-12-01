@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>KROSS LAB — интернет-магазин кроссовок</title>
-  <meta name="description" content="KROSS LAB — кроссовки для бега, баскетбола, скейта и города. Доставка по Казахстану, примерка при получении и обмен в течение 30 дней.">
+  <title>KROSS LAB | Магазин кроссовок</title>
+  <meta name="description" content="Кроссовки для бега, баскетбола, скейта и города. Доставка по Казахстану, примерка при получении и обмен в течение 30 дней.">
   <meta name="keywords" content="кроссовки, купить кроссовки, кеды, беговые кроссовки, баскетбольные кроссовки, интернет-магазин обуви, Казахстан">
   <meta name="author" content="KROSS LAB">
 
-  <meta property="og:title" content="KROSS LAB — интернет-магазин кроссовок">
+  <meta property="og:title" content="KROSS LAB | Магазин кроссовок">
   <meta property="og:description" content="Кроссовки для бега, баскетбола, скейта и города.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="images/banners/banner-1.jpg">
@@ -18,7 +18,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
 
@@ -30,7 +30,7 @@
   <header class="site-header">
     <nav class="navbar navbar-expand-lg" aria-label="Главное меню">
       <div class="container">
-        <a class="logo" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
+        <a class="logo" href="index.html">KROSS LAB</a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
           <span class="navbar-toggler-icon"></span>
@@ -66,37 +66,34 @@
           <div class="carousel-inner">
             <div class="carousel-item active">
               <div class="hero__slide">
+                <div class="hero__content">
+                  <h1 class="hero__title">Новая коллекция</h1>
+                  <p class="hero__text">Двенадцать моделей для бега, баскетбола, скейта и&nbsp;города. Примерка при&nbsp;получении.</p>
+                  <a href="#catalog" class="btn-kross">Смотреть каталог</a>
+                </div>
                 <img src="images/banners/banner-1.jpg" alt="Яркие кроссовки на городской улице" width="1600" height="700">
-                <div class="hero__content">
-                  <span class="hero__tag">Новая коллекция</span>
-                  <h1 class="hero__title">Кроссовки, в&nbsp;которых хочется гулять</h1>
-                  <p class="hero__text">Бег, баскетбол, скейт и город — 12 моделей с примеркой при получении.</p>
-                  <a href="#catalog" class="btn-kross btn-kross--accent">Смотреть каталог</a>
-                </div>
               </div>
             </div>
 
             <div class="carousel-item">
               <div class="hero__slide">
+                <div class="hero__content">
+                  <h2 class="hero__title">Зимние скидки</h2>
+                  <p class="hero__text">Три модели стали дешевле на&nbsp;17%, пока остаются размеры.</p>
+                  <button type="button" class="btn-kross" data-filter-link="sale">Показать модели со скидкой</button>
+                </div>
                 <img src="images/banners/banner-2.jpg" alt="Жёлтые замшевые кеды крупным планом" width="1600" height="700" loading="lazy">
-                <div class="hero__content">
-                  <span class="hero__tag">Скидки до 17%</span>
-                  <h2 class="hero__title">Зимняя распродажа</h2>
-                  <p class="hero__text">Снизили цены на любимые модели. Успейте, пока есть ваш размер.</p>
-                  <button type="button" class="btn-kross btn-kross--accent" data-filter-link="sale">Показать скидки</button>
-                </div>
               </div>
             </div>
 
             <div class="carousel-item">
               <div class="hero__slide">
-                <img src="images/banners/banner-3.jpg" alt="Чёрные кроссовки на ногах на фоне кирпичной стены" width="1600" height="700" loading="lazy">
                 <div class="hero__content">
-                  <span class="hero__tag">Промокод</span>
-                  <h2 class="hero__title">−10% на&nbsp;первый заказ</h2>
-                  <p class="hero__text">Введите промокод <strong>KROSS10</strong> в корзине при оформлении.</p>
-                  <a href="cart.html" class="btn-kross btn-kross--accent">Перейти в корзину</a>
+                  <h2 class="hero__title">Скидка 10% на&nbsp;первый заказ</h2>
+                  <p class="hero__text">Введите промокод KROSS10 в&nbsp;корзине при оформлении.</p>
+                  <a href="cart.html" class="btn-kross">Перейти в корзину</a>
                 </div>
+                <img src="images/banners/banner-3.jpg" alt="Чёрные кроссовки на ногах на фоне кирпичной стены" width="1600" height="700" loading="lazy">
               </div>
             </div>
           </div>
@@ -113,33 +110,21 @@
 
         <!-- преимущества -->
         <div class="features" id="features">
-          <div class="feature reveal">
-            <div class="feature__icon" aria-hidden="true">🚚</div>
-            <div>
-              <h3 class="feature__title">Доставка от 1 дня</h3>
-              <p class="feature__text">Бесплатно при заказе от 50 000 ₸</p>
-            </div>
+          <div class="feature">
+            <h3 class="feature__title">Доставка от 1 дня</h3>
+            <p class="feature__text">Бесплатно при заказе от&nbsp;50&nbsp;000&nbsp;₸.</p>
           </div>
-          <div class="feature reveal">
-            <div class="feature__icon" aria-hidden="true">👟</div>
-            <div>
-              <h3 class="feature__title">Примерка</h3>
-              <p class="feature__text">Платите только за то, что подошло</p>
-            </div>
+          <div class="feature">
+            <h3 class="feature__title">Примерка при получении</h3>
+            <p class="feature__text">Оплачиваете только те пары, которые подошли.</p>
           </div>
-          <div class="feature reveal">
-            <div class="feature__icon" aria-hidden="true">🔄</div>
-            <div>
-              <h3 class="feature__title">Обмен 30 дней</h3>
-              <p class="feature__text">Не подошёл размер — поменяем</p>
-            </div>
+          <div class="feature">
+            <h3 class="feature__title">Обмен 30 дней</h3>
+            <p class="feature__text">Если размер не подошёл, поменяем на&nbsp;другой.</p>
           </div>
-          <div class="feature reveal">
-            <div class="feature__icon" aria-hidden="true">💳</div>
-            <div>
-              <h3 class="feature__title">Рассрочка 0-0-12</h3>
-              <p class="feature__text">Без переплат и первого взноса</p>
-            </div>
+          <div class="feature">
+            <h3 class="feature__title">Рассрочка 0-0-12</h3>
+            <p class="feature__text">Без переплаты и&nbsp;первого взноса.</p>
           </div>
         </div>
       </div>
@@ -151,7 +136,7 @@
         <div class="catalog-head">
           <div>
             <h2 class="section-title">Каталог</h2>
-            <p class="section-subtitle mb-0">Выберите категорию или найдите модель по названию</p>
+            <p class="section-subtitle mb-0">Выберите категорию или найдите модель по названию.</p>
           </div>
 
           <div class="filters" id="filters" role="group" aria-label="Фильтр по категориям">
@@ -167,7 +152,7 @@
         <div class="toolbar">
           <div class="toolbar__search">
             <label for="searchInput" class="visually-hidden">Поиск по названию</label>
-            <input type="search" class="form-control" id="searchInput" placeholder="Поиск: например, Run или High">
+            <input type="search" class="form-control" id="searchInput" placeholder="Поиск по названию">
           </div>
           <div class="toolbar__sort">
             <label for="sortSelect" class="visually-hidden">Сортировка</label>
@@ -176,7 +161,7 @@
               <option value="price-asc">Сначала дешевле</option>
               <option value="price-desc">Сначала дороже</option>
               <option value="rating">По рейтингу</option>
-              <option value="name">По названию (A–Z)</option>
+              <option value="name">По названию</option>
             </select>
           </div>
         </div>
@@ -191,7 +176,8 @@
     <section class="pb-4" aria-labelledby="subscribeTitle">
       <div class="container">
         <div class="subscribe reveal">
-          <h2 class="subscribe__title" id="subscribeTitle">Подпишитесь и&nbsp;получите −10% на&nbsp;первый заказ</h2>
+          <h2 class="subscribe__title" id="subscribeTitle">Скидка 10% за&nbsp;подписку</h2>
+          <p class="subscribe__text">Раз в&nbsp;месяц пишем о&nbsp;новых моделях и&nbsp;распродажах.</p>
           <form id="subscribeForm" novalidate>
             <div class="subscribe__form">
               <label for="subscribeEmail" class="visually-hidden">Ваш e-mail</label>
@@ -210,8 +196,8 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-12 col-md-4">
-          <a class="logo mb-3" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
-          <p>Учебный проект интернет-магазина кроссовок по дисциплине «Web-дизайн».</p>
+          <a class="logo mb-3" href="index.html">KROSS LAB</a>
+          <p>Учебный проект по дисциплине «Web-дизайн».</p>
         </div>
         <div class="col-6 col-md-2">
           <h3 class="site-footer__title">Каталог</h3>
@@ -249,7 +235,7 @@
     <div id="cartToast" class="toast toast-kross" role="status" aria-live="polite" aria-atomic="true">
       <div class="toast-body d-flex justify-content-between align-items-center gap-3">
         <span id="toastText">Товар добавлен в корзину</span>
-        <a href="cart.html" class="btn-kross btn-kross--accent py-1 px-3">В корзину</a>
+        <a href="cart.html" class="btn-kross btn-sm">Открыть корзину</a>
       </div>
     </div>
   </div>

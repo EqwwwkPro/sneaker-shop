@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Корзина — KROSS LAB</title>
+  <title>Корзина | KROSS LAB</title>
   <meta name="description" content="Корзина интернет-магазина кроссовок KROSS LAB: проверьте товары, примените промокод и оформите заказ с доставкой.">
   <meta name="keywords" content="корзина, оформить заказ, доставка кроссовок, KROSS LAB">
   <meta name="author" content="KROSS LAB">
@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
 
@@ -26,7 +26,7 @@
   <header class="site-header">
     <nav class="navbar navbar-expand-lg" aria-label="Главное меню">
       <div class="container">
-        <a class="logo" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
+        <a class="logo" href="index.html">KROSS LAB</a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Открыть меню">
           <span class="navbar-toggler-icon"></span>
@@ -52,10 +52,9 @@
     <h1 class="page-title">Корзина</h1>
 
     <section class="empty-state d-none" id="cartEmpty">
-      <div class="empty-state__emoji" aria-hidden="true">🛒</div>
-      <h2 class="h3">В корзине пока пусто</h2>
-      <p class="text-secondary">Выберите пару в каталоге — мы привезём её на примерку.</p>
-      <a href="index.html#catalog" class="btn-kross">Перейти в каталог</a>
+      <h2 class="h3">В корзине пока ничего нет</h2>
+      <p class="text-secondary">Добавьте пару из каталога. Примерить её можно при получении.</p>
+      <a href="index.html#catalog" class="btn-kross">Открыть каталог</a>
     </section>
 
     <div class="cart-layout" id="cartContent">
@@ -110,11 +109,11 @@
                   <div class="delivery-options">
                     <div class="delivery-option">
                       <input type="radio" name="delivery" id="deliveryCourier" value="courier" checked>
-                      <label for="deliveryCourier">Курьер <span>1–5 дней, примерка при получении</span></label>
+                      <label for="deliveryCourier">Курьер <span>До 5 дней, примерка при получении</span></label>
                     </div>
                     <div class="delivery-option">
                       <input type="radio" name="delivery" id="deliveryPickup" value="pickup">
-                      <label for="deliveryPickup">Самовывоз <span>Алматы, пр. Абая, 10 — бесплатно</span></label>
+                      <label for="deliveryPickup">Самовывоз <span>Алматы, пр. Абая, 10. Бесплатно</span></label>
                     </div>
                   </div>
                 </fieldset>
@@ -141,7 +140,7 @@
               </div>
 
               <div class="col-12">
-                <button type="submit" class="btn-kross w-100">Подтвердить заказ</button>
+                <button type="submit" class="btn-kross w-100">Оформить заказ</button>
               </div>
             </div>
           </form>
@@ -160,7 +159,7 @@
         <form class="promo" id="promoForm" novalidate>
           <label for="promoInput" class="visually-hidden">Промокод</label>
           <input type="text" class="form-control" id="promoInput" placeholder="Промокод">
-          <button type="submit">OK</button>
+          <button type="submit">Применить</button>
         </form>
         <p class="promo__message" id="promoMessage" aria-live="polite"></p>
       </aside>
@@ -172,8 +171,8 @@
     <div class="container">
       <div class="row g-4">
         <div class="col-12 col-md-4">
-          <a class="logo mb-3" href="index.html"><span class="logo__mark">K</span>KROSS LAB</a>
-          <p>Учебный проект интернет-магазина кроссовок по дисциплине «Web-дизайн».</p>
+          <a class="logo mb-3" href="index.html">KROSS LAB</a>
+          <p>Учебный проект по дисциплине «Web-дизайн».</p>
         </div>
         <div class="col-6 col-md-2">
           <h3 class="site-footer__title">Каталог</h3>
@@ -211,7 +210,7 @@
     <div id="cartToast" class="toast toast-kross" role="status" aria-live="polite" aria-atomic="true">
       <div class="toast-body d-flex justify-content-between align-items-center gap-3">
         <span id="toastText">Товар добавлен в корзину</span>
-        <a href="cart.html" class="btn-kross btn-kross--accent py-1 px-3">В корзину</a>
+        <a href="cart.html" class="btn-kross btn-sm">Открыть корзину</a>
       </div>
     </div>
   </div>
@@ -222,7 +221,7 @@
       <div class="modal-content">
         <div class="modal-body">
           <div class="order-modal__icon" aria-hidden="true">✓</div>
-          <h2 class="h3 mb-2" id="orderModalTitle">Заказ оформлен!</h2>
+          <h2 class="h3 mb-2" id="orderModalTitle">Заказ оформлен</h2>
           <p class="mb-1">Номер заказа: <strong id="orderNumber"></strong></p>
           <p class="text-secondary" id="orderText"></p>
           <a href="index.html" class="btn-kross mt-2">Вернуться в магазин</a>

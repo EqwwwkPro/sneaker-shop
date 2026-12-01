@@ -59,7 +59,7 @@ function renderThumbs() {
 
 // данные товара
 function renderProduct(product) {
-  document.title = product.name + " — купить кроссовки в KROSS LAB";
+  document.title = product.name + " | KROSS LAB";
   document.querySelector('meta[name="description"]').setAttribute(
     "content",
     "Кроссовки " + product.name + " (" + product.color.toLowerCase() + ") за " + formatPrice(product.price) + ". " + product.description
@@ -95,8 +95,8 @@ function renderProduct(product) {
   }
 
   galleryImages = [
-    { src: product.image, alt: "Кроссовки " + product.name + " — общий вид" },
-    { src: product.detail, alt: "Кроссовки " + product.name + " — крупный план" },
+    { src: product.image, alt: "Кроссовки " + product.name + ", общий вид" },
+    { src: product.detail, alt: "Кроссовки " + product.name + ", крупный план" },
     { src: "images/products/lifestyle.jpg", alt: "Кроссовки на ногах на улице" }
   ];
   renderThumbs();
@@ -196,7 +196,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const size = Number(checked.value);
     addToCart(product.id, size, quantity);
-    showToast(product.name + ", размер " + size + " — в корзине!");
+    showToast("Добавлено в корзину: " + product.name + ", размер " + size);
 
     const counter = document.getElementById("cartCounter");
     counter.classList.remove("bump");
